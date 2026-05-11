@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-teal-dark: #0F6E56;
+  --color-teal-deep: #062C22;
+  --color-teal-primary: #1D9E75;
+  --color-teal-light: #E9F7F3;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-gray-50 text-gray-900;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.clip-hero {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+}
